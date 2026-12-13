@@ -1,0 +1,26 @@
+:root {
+  --bg-dark: #050607;
+  --bg-elevated: #0b0d10;
+  --bg-yellow: #feff00;
+  --ink-light: #ffffff;
+  --ink-muted: rgba(255, 255, 255, 0.64);
+  --ink-dim: rgba(255, 255, 255, 0.32);
+  --ink-dark: #050607;
+  --rule-light: rgba(255, 255, 255, 0.2);
+  --rule-dark: rgba(5, 6, 7, 0.28);
+
+  --mc-yellow: #feff00;
+  --mc-cyan: #7fffff;
+  --mc-violet: #7f3aef;
+  --mc-lime: #a9ff00;
+  --mc-cobalt: #5372ff;
+  --mc-amber: #ff9d2e;
+
+  --font-display: 'Syncopate', system-ui, sans-serif;
+  --font-mono: 'Roboto Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-jp: 'Noto Sans JP', sans-serif;
+
+  --nav-h: 68px;
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.76, 0, 0.24, 1);
+}
